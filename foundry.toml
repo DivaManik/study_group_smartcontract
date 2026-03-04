@@ -1,0 +1,17 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+
+remappings= [
+    "forge-std/=lib/forge-std/src/",
+    "@src/=src/"
+]
+
+[rpc_endpoints]
+base_testnet = "${RPC_URL_BASE_TESTNET}"
+kairos_testnet = "${RPC_URL_KAIROS_TESTNET}"
+hyperliquid_testnet = "${RPC_URL_HYPERLIQUID_TESNET}"
+
+
+# See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options
